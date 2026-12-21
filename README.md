@@ -61,4 +61,4 @@ node --test hosted/devnet-draw.test.mjs
 
 This is a review snapshot, not a deployment bundle. It includes the client, game rules, hosted request handling, Rust consumer, verifier and tests. The multiplayer service requires private replay data and storage. Publishing the full bank would let players look up prices before selling. Play multiplayer on the [hosted build](https://beat-my-exit.vercel.app/new). Don't serve this directory as a website.
 
-Historical market data: [GeckoTerminal](https://www.geckoterminal.com/solana). Points start at 100. The solo sample is in `noah-replay-2026-12-17.csv`. Font licenses are in `app/assets`. The demo uses the game's original Oya soundtrack. AI tools assisted with implementation, testing and demo production.
+Historical market data: [GeckoTerminal](https://www.geckoterminal.com/solana). Points start at 100. The solo sample is in `noah-replay-2026-12-17.csv`. Font licenses are in `app/assets`. The demo uses the game's original Oya soundtrack.
