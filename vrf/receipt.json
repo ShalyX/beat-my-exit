@@ -1,0 +1,10 @@
+{
+  "network": "devnet",
+  "program": "Eh1vUHaE2wDznwd84jVUuHmja1kwKKuMpVtLuPDdnFhM",
+  "payer": "5hdN3PodQdxT2PHgmjrcvCL65CL5ALKo2Q6cxinNb1He",
+  "round": "EAafr1PhuraJgZZ6hsh7WT1ChD7epuf2fGYeqDVYaujk",
+  "commitment": "20f7a71b64c6bf7943756f8746c7e4b4220f24e1b63bf6fe810ba235c98bae70",
+  "randomness": "81b4b3b56dc4891949a3218b925300246f8968f5c0bfa5bd00ad15cdd83df8c0",
+  "request": "5vcYbDcxRMYAKM7CvxVneBsrpL87hNZPzKBw4ReAhCbWx7TGGvnv8biJUfRBQr46WvAvA1EG5ReiXfPjAHcfsKJH",
+  "fulfill": "41a55PzybVj2XZNnAPmxRFHBG21yBxDsVzUZwRLsz7Y8S16BUzqnVFCguL1BR46jcXTdGQUeAWf24cWQmVGRK5yX"
+}

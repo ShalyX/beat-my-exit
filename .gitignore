@@ -1,0 +1,17 @@
+node_modules/
+target/
+dist/
+.cache/
+.vercel/
+.local/
+.evidence/
+.env*
+*.pem
+*.key
+*.sqlite*
+*.db
+*.so
+*-keypair.json
+wallet*.json
+app/server/markets.json
+app/server/replays.csv

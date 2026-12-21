@@ -1,0 +1,70 @@
+/* The two ways into the hosted game. Leave the story footer and sound menu in flow. */
+.opening .choices {
+  position: sticky;
+  bottom: 0;
+  z-index: 2;
+  display: grid;
+  gap: 12px;
+  padding: 8px 0 max(10px, env(safe-area-inset-bottom));
+  background: var(--bg);
+}
+.choices::before {
+  content: '';
+  position: absolute;
+  inset: -10px 0 auto;
+  height: 10px;
+  background: linear-gradient(transparent, var(--bg));
+  pointer-events: none;
+}
+.opening .talk { margin-bottom: 8px; }
+.choices + .foot { margin-top: 4px; }
+.choices #friends {
+  width: 100%;
+  min-height: 66px;
+  margin: 0;
+  padding: 10px 16px;
+  gap: 12px;
+  border: 2px solid var(--fg);
+  border-radius: 10px;
+  box-shadow: 0 4px var(--fg);
+  color: var(--fg);
+  background: var(--yellow);
+  text-decoration: none;
+  line-height: 1.18;
+}
+.choices #friends:hover { background: #ffdc64; }
+.choices #friends:active { transform: translateY(3px); box-shadow: 0 1px var(--fg); }
+.choices .invite-title {
+  flex: 1;
+  text-align: left;
+  font-size: clamp(18px, 4.65vw, 22px);
+  letter-spacing: -.035em;
+}
+.choices .invite-title small {
+  display: block;
+  margin-top: 3px;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+.choices .arrow { width: 26px; }
+.choices .duo { width: 42px; height: 40px; flex: none; display: flex; align-items: center; }
+.choices .duo .face { flex: none; width: 30px; height: 30px; border: 2px solid var(--fg); border-radius: 50%; }
+.choices .duo .face + .face { margin-left: -14px; transform: translateY(3px); }
+.choices #laugh { min-height: 54px; padding: 8px 12px; gap: 10px; font-size: 18px; letter-spacing: -.02em; }
+.choices #laugh .laughicon { width: 32px; }
+.choices #laugh small { font-size: 14px; font-weight: 500; letter-spacing: 0; color: #fffaf1; }
+@media (max-width: 380px) {
+  .choices #friends { padding: 8px 10px; gap: 8px; min-height: 60px; }
+  .choices .invite-title { font-size: 17px; }
+  .choices .arrow { width: 20px; }
+  .choices .duo { width: 40px; }
+  .choices .invite-title small { font-size: 12px; }
+  .choices #laugh { font-size: 17px; min-height: 50px; gap: 8px; }
+  .choices #laugh .laughicon { width: 30px; }
+}
+@media (max-height: 530px) and (orientation: landscape) {
+  .opening .choices { padding-top: 4px; gap: 10px; }
+  .choices #friends { min-height: 56px; padding-block: 6px; }
+  .choices #laugh { min-height: 48px; padding-block: 5px; }
+}
